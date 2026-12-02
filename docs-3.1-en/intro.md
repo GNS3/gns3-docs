@@ -81,6 +81,6 @@ If you have questions or suggestions, visit the [GNS3 website](https://gns3.com)
 
 GNS3 documentation is hosted on GitHub. Issues and Pull Requests are welcome:
 
-- **Docs repository**: [github.com/mother/gns3-docs](https://github.com/mother/gns3-docs)
+- **Docs repository**: [github.com/gns3/gns3-docs](https://github.com/gns3/gns3-docs)
 - **Submit an Issue**: Report errors or omissions by opening an Issue
 - **Submit a PR**: Fork the repository, make changes, and submit a Pull Request
