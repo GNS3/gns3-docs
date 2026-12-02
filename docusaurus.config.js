@@ -1,11 +1,11 @@
 module.exports = {
    title: 'GNS3 Documentation',
    tagline: 'The official guide and reference for GNS3',
-   url: 'https://mother.github.io',
+   url: 'https://gns3.github.io',
    baseUrl: '/',
    trailingSlash: false,
    favicon: 'img/favicon.ico',
-   organizationName: 'mother',
+   organizationName: 'gns3',
    projectName: 'gns3-docs',
    headTags: [
       {
@@ -121,7 +121,7 @@ module.exports = {
             },
             docs: {
                sidebarPath: require.resolve('./sidebars.js'),
-               editUrl: 'https://github.com/mother/gns3-docs/blob/master/'
+               editUrl: 'https://github.com/gns3/gns3-docs/blob/main/'
             },
             theme: {
                customCss: require.resolve('./src/css/custom.css')
@@ -137,7 +137,7 @@ module.exports = {
             path: 'docs-3.1-cn',
             routeBasePath: 'docs-3.1-cn',
             sidebarPath: require.resolve('./sidebars-3.1-cn.js'),
-            editUrl: 'https://github.com/mother/gns3-docs/blob/master/',
+            editUrl: 'https://github.com/gns3/gns3-docs/blob/main/',
          },
       ],
       [
@@ -147,7 +147,7 @@ module.exports = {
             path: 'docs-3.1-en',
             routeBasePath: 'docs-3.1-en',
             sidebarPath: require.resolve('./sidebars-3.1-en.js'),
-            editUrl: 'https://github.com/mother/gns3-docs/blob/master/',
+            editUrl: 'https://github.com/gns3/gns3-docs/blob/main/',
          },
       ],
       'docusaurus-plugin-image-zoom',
