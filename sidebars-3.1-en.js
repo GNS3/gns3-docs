@@ -5,7 +5,9 @@ module.exports = {
       type: 'category',
       label: 'New Features in 3.1',
       link: { type: 'doc', id: 'new-features-3.1/intro' },
-      items: [],
+      items: [
+        'new-features-3.1/resource-pools',
+      ],
     },
     {
       type: 'category',
