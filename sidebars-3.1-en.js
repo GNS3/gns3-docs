@@ -7,6 +7,7 @@ module.exports = {
       link: { type: 'doc', id: 'new-features-3.1/intro' },
       items: [
         'new-features-3.1/resource-pools',
+        'new-features-3.1/ldap-authentication',
       ],
     },
     {
