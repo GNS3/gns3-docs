@@ -13,6 +13,7 @@ GNS3 VM works with many virtualization platforms. You can choose the right one b
 | Virtualization Platform | File Format | Best For | Operating System |
 |------------------------|-------------|----------|------------------|
 | **VirtualBox** | .ova | Free and open source, good for personal use | Windows/macOS/Linux |
+| **UTM** | .utm (in .tar.xz) | Experimental ARM64 VM | macOS on Apple Silicon |
 | **VMware Workstation** | .ovf | Good performance, many features | Windows/macOS/Linux |
 | **VMware ESXi** | .ovf | Enterprise virtualization, production use | Dedicated system |
 | **KVM/QEMU** | .qcow2 | Linux native virtualization, great performance | Linux |
@@ -23,6 +24,7 @@ GNS3 VM works with many virtualization platforms. You can choose the right one b
 ### For Personal Learning and Development
 - **VirtualBox** - Free and open source, easy to use, good for beginners
 - **VMware Workstation** - Excellent performance, feature rich
+- **UTM** - Run the experimental ARM64 VM on Apple Silicon
 
 ### For Production Environment
 - **VMware ESXi** - Enterprise solution, stable and reliable
@@ -36,6 +38,7 @@ GNS3 VM works with many virtualization platforms. You can choose the right one b
 Choose your virtualization platform and read the guide:
 
 - [How to use GNS3 VM with VirtualBox](virtualbox-usage.md)
+- [How to use GNS3 VM with UTM](utm-usage.md)
 - [How to use GNS3 VM with VMware Workstation](vmware-workstation-usage.md)
 - [How to use GNS3 VM with VMware ESXi](vmware-esxi-usage.md)
 - [How to use GNS3 VM with KVM/QEMU](kvm-usage.md)
@@ -45,7 +48,7 @@ Choose your virtualization platform and read the guide:
 
 No matter which platform you choose, make sure your system meets these basic requirements:
 
-- **CPU**: Supports hardware virtualization (VT-x/AMD-V)
+- **CPU**: Supports hardware virtualization (VT-x/AMD-V for x86 platforms, or Apple Silicon for the ARM64 UTM image)
 - **Memory**: 4GB of free memory recommended (GNS3 VM typically uses 2-4GB)
 - **Disk**: At least 20GB of free disk space
 - **Network**: A stable internet connection

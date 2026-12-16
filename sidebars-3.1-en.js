@@ -16,6 +16,7 @@ module.exports = {
       items: [
         'gns3-vm/gns3-vm-usage',
         'gns3-vm/virtualbox-usage',
+        'gns3-vm/utm-usage',
         'gns3-vm/kvm-usage',
         'gns3-vm/hyperv-usage',
         'gns3-vm/vmware-workstation-usage',
