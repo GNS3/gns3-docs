@@ -68,7 +68,7 @@ Appliances that have ARM images available show `(arm64)` or `(aarch64)` in their
 
 ![Installing a Qemu appliance for ARM64](/img/gns3-vm/utm/04-install-qemu-appliance-arm64.png)
 
-It is possible to install a Qemu appliance that does not have an ARM64 image however as previously mentioned running it will require emulation which depending on the appliance may be fast enough or totally unusable... A warning indicating that emulation is being used will be shown in the notifications. For example with IOSv-L2:
+It is possible to install a Qemu appliance that does not have an ARM64 image however as previously mentioned running it will require emulation which depending on the appliance may be fast enough or totally unusable... A warning indicating that emulation is being used will be shown in the notifications once the node is started. For example with IOSv-L2:
 
 ![Running an emulated Qemu node](/img/gns3-vm/utm/05-running-qemu-node-not-arm64-ready.png)
 
@@ -85,6 +85,6 @@ gns3@gns3vm:~$ file /usr/bin/vpcs
 /usr/bin/vpcs: ELF 64-bit LSB shared object, ARM aarch64, version 1 (SYSV), dynamically linked, interpreter /lib/ld-linux-aarch64.so.1, BuildID[sha1]=2403ecb5c20e3f8264d0bafa15c022dd6e7b6759, for GNU/Linux 3.7.0, stripped
 ```
 
-### Dynamips and VPCS
+### Dynamips
 
 Dynamips now supports ARM64 since version v0.2.26 (mips64 to aarch64 and ppc32 to aarch64 dynamic recompilers have been added) and it is no longer necessary to run Dynamips without its Just-In-Time (JIT) dynamic recompilation engine, forcing it to emulate MIPS CPU instructions via standard software interpretation. This means that IOS images should run much faster on the ARM64 GNS3 VM than they did previously.
