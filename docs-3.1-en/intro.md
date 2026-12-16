@@ -22,6 +22,7 @@ Welcome to the GNS3 3.1 documentation. This guide explains the main features of 
 ### GNS3 VM Installation
 
 - **[How to use GNS3 VM with VirtualBox](gns3-vm/virtualbox-usage.md)** - VirtualBox platform
+- **[How to use GNS3 VM with UTM](gns3-vm/utm-usage.md)** - Apple Silicon Macs
 - **[How to use GNS3 VM with VMware Workstation](gns3-vm/vmware-workstation-usage.md)** - VMware Workstation platform
 - **[How to use GNS3 VM with VMware ESXi](gns3-vm/vmware-esxi-usage.md)** - VMware ESXi platform
 - **[How to use GNS3 VM with KVM/QEMU](gns3-vm/kvm-usage.md)** - Linux KVM platform
